@@ -164,7 +164,7 @@ const ArticlePage = () => {
             </p>
           )}
 
-          <div className="byline mt-5 flex flex-wrap items-center gap-x-2 gap-y-1">
+          <div className="byline font-sauce mt-5 flex flex-wrap items-center gap-x-2 gap-y-1">
             <span className="text-brand-red">Por {article.author}</span>
             <span>·</span>
             <span>{formatDate(article.date)}</span>
@@ -174,7 +174,7 @@ const ArticlePage = () => {
 
           {/* Compartilhar */}
           <div className="mt-5 flex items-center gap-2 border-y border-neutral-200 py-3">
-            <span className="byline mr-1">Compartilhar</span>
+            <span className="byline font-sauce mr-1">Compartilhar</span>
             {shareButtons.map(({ type, label, Icon }) => (
               <button
                 key={type}

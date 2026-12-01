@@ -26,8 +26,8 @@ export default function NewsletterSignup() {
   };
 
   return (
-    <div className="bg-ink text-white px-6 py-10 sm:px-10 sm:py-12">
-      <h2 className="font-mono text-lg font-bold uppercase tracking-[0.12em] leading-snug text-brand-yellow">
+    <div className="bg-ink font-sauce text-white px-6 py-10 sm:px-10 sm:py-12">
+      <h2 className="font-sauce text-lg font-bold uppercase tracking-[0.12em] leading-snug text-brand-yellow">
         Receba o Portal Sîni no seu e-mail
       </h2>
       <p className="mt-2 max-w-md text-sm text-neutral-400">
@@ -35,7 +35,7 @@ export default function NewsletterSignup() {
       </p>
 
       {status === 'success' ? (
-        <p className="mt-6 flex items-center gap-2 font-mono text-sm uppercase tracking-wide text-brand-yellow">
+        <p className="mt-6 flex items-center gap-2 font-sauce text-sm uppercase tracking-wide text-brand-yellow">
           <Check className="h-4 w-4" /> Inscrição concluída!
         </p>
       ) : (
@@ -69,7 +69,7 @@ export default function NewsletterSignup() {
       )}
 
       {status === 'error' && (
-        <p className="mt-3 font-mono text-xs uppercase tracking-wide text-brand-red">
+        <p className="mt-3 font-sauce text-xs uppercase tracking-wide text-brand-red">
           Não foi possível inscrever. Tente novamente.
         </p>
       )}
