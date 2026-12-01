@@ -10,7 +10,7 @@ const socials = [
 
 const Footer = () => {
   return (
-    <footer className="mt-16 bg-ink text-white">
+    <footer className="mt-16 bg-ink font-sauce text-white">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-14">
         <div className="grid gap-12 md:grid-cols-3">
           {/* Marca + missão */}
@@ -27,7 +27,7 @@ const Footer = () => {
 
           {/* Navegação */}
           <div>
-            <h4 className="font-mono text-xs font-bold uppercase tracking-[0.15em] text-brand-yellow border-b border-neutral-700 pb-2">
+            <h4 className="font-sauce text-xs font-bold uppercase tracking-[0.15em] text-brand-yellow border-b border-neutral-700 pb-2">
               Navegação
             </h4>
             <ul className="mt-4 flex flex-col gap-3">
@@ -50,7 +50,7 @@ const Footer = () => {
 
           {/* Conecte-se */}
           <div>
-            <h4 className="font-mono text-xs font-bold uppercase tracking-[0.15em] text-brand-yellow border-b border-neutral-700 pb-2">
+            <h4 className="font-sauce text-xs font-bold uppercase tracking-[0.15em] text-brand-yellow border-b border-neutral-700 pb-2">
               Conecte-se
             </h4>
             <div className="mt-4 flex items-center gap-4">
@@ -74,10 +74,10 @@ const Footer = () => {
       {/* Barra de crédito */}
       <div className="border-t border-neutral-800">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span className="byline text-neutral-500">
+          <span className="byline font-sauce text-neutral-500">
             © {new Date().getFullYear()} Portal Sîni
           </span>
-          <Link to="/linkedin" className="byline text-neutral-500 transition-colors hover:text-white">
+          <Link to="/linkedin" className="byline font-sauce text-neutral-500 transition-colors hover:text-white">
             Desenvolvido por Almir Gabriel
           </Link>
         </div>

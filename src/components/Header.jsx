@@ -28,7 +28,7 @@ const Header = () => {
               <Link
                 key={link.to}
                 to={link.to}
-                className="font-mono text-xs font-bold uppercase tracking-[0.15em] text-ink transition-colors hover:text-brand-red"
+                className="font-sauce text-xs font-bold uppercase tracking-[0.15em] text-ink transition-colors hover:text-brand-red"
               >
                 {link.label}
               </Link>
@@ -64,7 +64,7 @@ const Header = () => {
                 key={link.to}
                 to={link.to}
                 onClick={() => setOpen(false)}
-                className="font-mono text-sm font-bold uppercase tracking-[0.15em] text-ink py-2 transition-colors hover:text-brand-red"
+                className="font-sauce text-sm font-bold uppercase tracking-[0.15em] text-ink py-2 transition-colors hover:text-brand-red"
               >
                 {link.label}
               </Link>
@@ -72,7 +72,7 @@ const Header = () => {
             <Link
               to="/admin"
               onClick={() => setOpen(false)}
-              className="font-mono text-sm font-bold uppercase tracking-[0.15em] text-ink py-2 transition-colors hover:text-brand-red flex items-center gap-2"
+              className="font-sauce text-sm font-bold uppercase tracking-[0.15em] text-ink py-2 transition-colors hover:text-brand-red flex items-center gap-2"
             >
               <User className="h-4 w-4" /> Administração
             </Link>

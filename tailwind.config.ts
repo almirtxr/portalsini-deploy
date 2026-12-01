@@ -33,6 +33,7 @@ export default {
         sans: ["Inter", "system-ui", "sans-serif"],
         heading: ["Archivo", "Inter", "sans-serif"],
         mono: ["'Space Mono'", "ui-monospace", "monospace"],
+        sauce: ["'Open Sauce Sans'", "Inter", "sans-serif"],
       },
       keyframes: {
         "fade-in": {

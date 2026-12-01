@@ -33,9 +33,9 @@
 
 /* ── Utilitários editoriais reutilizáveis ──────────────────────────────────── */
 @layer components {
-  /* Rótulo de categoria — mono, maiúsculo, acento da marca */
+  /* Rótulo de categoria — Open Sauce, maiúsculo, acento da marca */
   .cat-label {
-    @apply font-mono text-xs font-bold uppercase tracking-[0.15em] text-brand-red;
+    @apply font-sauce text-xs font-bold uppercase tracking-[0.15em] text-brand-red;
   }
 
   /* Assinatura / metadados — mono, maiúsculo, discreto */
@@ -112,7 +112,7 @@
   }
   /* Caixas "imagem com texto" do editor (TipTap) */
   .article-content [data-type="image-with-text"] {
-    @apply my-6 overflow-hidden rounded border border-neutral-200 bg-neutral-50 p-4;
+    @apply my-6 overflow-hidden;
   }
   @screen sm {
     .article-content [data-type="image-with-text"][data-align="right"] {
